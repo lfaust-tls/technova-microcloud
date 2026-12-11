@@ -1,0 +1,15 @@
+# Passwoerter und Zugangsdaten
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Temp*räre Dateien
+*.log
+*.tmp
+
+# Lokale*Sicherungsdateien
+*.bak
+backup/
+``*
